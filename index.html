@@ -1,0 +1,621 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>S-Series Suite XSDgo — Candidatura Incubazione I3P</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="stylesheet" href="deck.css" />
+  </head>
+  <body>
+    <!-- ════════ 01 · Copertina ════════ -->
+    <section class="slide slide--dark slide--center">
+      <p style="font-size: 30px; font-weight: 700; letter-spacing: -0.6px; margin-bottom: 22px">
+        S-Series Suite <span class="accent">XSDgo</span>
+      </p>
+      <p class="eyebrow">Candidatura — Incubazione in I3P</p>
+      <h1 class="display">
+        Una piattaforma che si costruisce<br />da sola a partire dallo <span class="accent">standard</span> che le dai.
+      </h1>
+      <p class="lede" style="margin-top: 26px; max-width: 780px">
+        Software di compliance e dati tecnici per la filiera aerospazio &amp; difesa — generato direttamente dallo
+        standard ASD/AIA, non scritto a mano campo per campo.
+      </p>
+      <div class="badges" style="margin-top: 40px">
+        <span class="badge">Tagir Sharipov, Fondatore</span>
+        <span class="badge">Italia</span>
+        <span class="badge">Pre-revenue · prodotto funzionante</span>
+      </div>
+      <div class="badges" style="margin-top: 12px">
+        <span class="badge badge--std" style="--badge-color: #044064">S2000M</span>
+        <span class="badge badge--std" style="--badge-color: #396542">S3000L</span>
+        <span class="badge badge--std" style="--badge-color: #a53041">S4000P</span>
+        <span class="badge badge--std" style="--badge-color: #4c575a">S5000F</span>
+        <span class="badge badge--std" style="--badge-color: #28676f">S6000T</span>
+        <span class="badge badge--std" style="--badge-color: #3b3355">SX002D</span>
+      </div>
+      <span class="slide__num">01</span>
+    </section>
+
+    <!-- ════════ 02 · Contesto ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">Prima un po' di contesto</p>
+        <h1>Gli standard S-Series governano i dati tecnici di ogni programma aerospaziale e della difesa — e ognuno è enorme</h1>
+      </div>
+      <div class="slide__body">
+        <div class="fill" style="display: grid; grid-template-columns: 1.6fr 0.75fr; gap: 24px; min-height: 0">
+          <div class="stack">
+            <p class="lede">
+              S-Series è la famiglia di specifiche ASD/AIA che regola l'Integrated Logistic Support (ILS) di satelliti,
+              lanciatori, velivoli, veicoli e sistemi di difesa: scomposizione del prodotto, analisi di supporto
+              logistico, manutenzione preventiva, ricambi, addestramento. È definita attraverso schemi XML di dimensioni
+              industriali.
+            </p>
+            <div class="fill" style="display: grid; grid-template-columns: 1.4fr 1fr; gap: 24px; min-height: 0">
+              <div class="stack">
+                <div class="shot shot--contain">
+                  <img src="shots/s3000l-task-cluster.png" alt="Unit of Functionality Task di S3000L, espansa" />
+                </div>
+                <p class="shot__caption">
+                  Un frammento del modello ufficiale — S3000L (Logistic Support Analysis).
+                </p>
+              </div>
+              <div class="stack" style="justify-content: center; gap: 28px">
+                <div>
+                  <p class="stat__value stat__value--sm">22</p>
+                  <p class="stat__label">classi e relazioni dentro questa sola Unit of Functionality</p>
+                </div>
+                <div>
+                  <p class="stat__value stat__value--sm">41</p>
+                  <p class="stat__label">Unit of Functionality dentro questo solo standard — «Task» è una di esse</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="stack">
+            <div class="shot">
+              <img src="shots/s3000l-uof-tree.png" alt="Albero delle Unit of Functionality di S3000L" />
+            </div>
+            <p class="shot__caption">L'elenco completo — per un solo standard. Ogni altro standard ha il suo.</p>
+          </div>
+        </div>
+      </div>
+      <span class="slide__num">02</span>
+    </section>
+
+    <!-- ════════ 03 · Il problema ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">Il problema</p>
+        <h1>Chi costruisce questo software e chi ci lavora sopra pagano lo stesso divario</h1>
+      </div>
+      <div class="slide__body">
+        <div class="split">
+          <div class="compare compare--bad">
+            <p class="compare__head">Se questo software lo costruisci</p>
+            <ul class="list list--cross">
+              <li>
+                <strong>Centinaia di tipi, fatti a mano</strong> — ognuno vuole la sua tabella, la sua maschera e le sue
+                regole di validazione, scritte da uno sviluppatore.
+              </li>
+              <li>
+                <strong>Nuova issue dello standard = nuovo progetto</strong> — gran parte del lavoro fatto a mano va
+                rifatta, non aggiornata.
+              </li>
+              <li>
+                <strong>Sottoinsieme rilasciato = sottoinsieme supportato</strong> — si rilascia ciò per cui c'era tempo
+                e budget, non lo standard intero.
+              </li>
+            </ul>
+          </div>
+          <div class="compare compare--bad">
+            <p class="compare__head">Se su questo software ci lavori</p>
+            <ul class="list list--cross">
+              <li>
+                <strong>Campi mancanti → il tuo foglio Excel</strong> — quello che il fornitore non ha costruito va
+                comunque tracciato da qualche parte.
+              </li>
+              <li>
+                <strong>Modifica a una maschera = preventivo + release</strong> — cambiare anche solo un'etichetta o una
+                tendina significa chiedere al fornitore e aspettare.
+              </li>
+              <li>
+                <strong>Nuova issue, sui tempi del fornitore</strong> — la adotti quando ci arriva lui, non quando serve
+                al tuo programma.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <p class="note">
+          Il vincolo è la dimensione della specifica — non la dimensione di un singolo team. E l'80% della filiera
+          aerospaziale italiana è fatto di PMI, che quel lavoro non possono permetterselo affatto.
+        </p>
+      </div>
+      <span class="slide__num">03</span>
+    </section>
+
+    <!-- ════════ 04 · La soluzione ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">La soluzione</p>
+        <h1>Carica i file XSD dello standard. Ottieni l'applicazione.</h1>
+        <p class="lede">
+          XSDgo legge lo schema XML di una specifica e ne genera un'applicazione enterprise funzionante — database,
+          maschere, validazione e motore di scambio XML — conforme allo standard, senza una riga di codice scritta per
+          singolo tipo di dato.
+        </p>
+      </div>
+      <div class="slide__body">
+        <div class="grid cols-2 fill" style="gap: 20px">
+          <div class="card">
+            <p class="card__title">Applicazione completa, subito</p>
+            <p class="card__body">Database, interfaccia e scambio dati generati insieme, nello stesso passaggio.</p>
+          </div>
+          <div class="card">
+            <p class="card__title">Configurabile ed estendibile</p>
+            <p class="card__body">
+              Rietichettare un campo, nasconderlo, adattare un flusso di lavoro o innestare una vista personalizzata è
+              configurazione — non una modifica al motore.
+            </p>
+          </div>
+          <div class="card">
+            <p class="card__title">Più standard insieme</p>
+            <p class="card__body">
+              Carica più di una specifica e gli oggetti che hanno in comune funzionano insieme, senza integrazione.
+            </p>
+          </div>
+          <div class="card">
+            <p class="card__title">Dimensionato per programmi reali</p>
+            <p class="card__body">Collaudato su 1.000.000 di parti e 6 milioni di record, su uno stack ordinario.</p>
+          </div>
+        </div>
+      </div>
+      <span class="slide__num">04</span>
+    </section>
+
+    <!-- ════════ 05 · Prova ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">Prove, non promesse</p>
+        <h1>Questo elenco non l'ha scritto nessuno, e questa maschera nemmeno</h1>
+      </div>
+      <div class="slide__body">
+        <div class="split" style="gap: 24px">
+          <div class="stack">
+            <div class="shot"><img src="shots/list.png" alt="Elenco generato di entità" /></div>
+            <p class="shot__caption">Filtro, ordinamento, selettore di colonne — la stessa schermata per ogni tipo.</p>
+          </div>
+          <div class="stack">
+            <div class="shot"><img src="shots/edit.png" alt="Maschera generata per l'entità" /></div>
+            <p class="shot__caption">Gruppi, identificatori ripetibili, figli annidati — direttamente dall'XSD.</p>
+          </div>
+        </div>
+        <p class="note" style="margin-top: auto">
+          Attivo oggi: <strong>2.463 tipi di dato</strong> e <strong>17.100 campi</strong> generati automaticamente da
+          <strong>6 specifiche ASD/AIA</strong> importate — 0 righe di codice scritte a mano per singolo tipo.
+        </p>
+      </div>
+      <span class="slide__num">05</span>
+    </section>
+
+    <!-- ════════ 06 · Perché ora ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">Perché ora</p>
+        <h1>Tre cambiamenti arrivano insieme sulla filiera aerospazio &amp; difesa</h1>
+      </div>
+      <div class="slide__body">
+        <div class="grid cols-3 fill">
+          <div class="card">
+            <p class="card__title">La spesa per la difesa sta crescendo in fretta</p>
+            <p class="card__body">
+              Il fatturato dell'industria della difesa europea è cresciuto del <strong>13,8% nel solo 2024</strong>,
+              a €183,4 mld. Ogni nuovo programma porta con sé obblighi contrattuali sui dati ILS che scendono lungo
+              tutta la catena di fornitura, fino a imprese che non li hanno mai affrontati prima.
+            </p>
+          </div>
+          <div class="card">
+            <p class="card__title">Lo standard è appena diventato generabile</p>
+            <p class="card__body">
+              ASD/AIA ha armonizzato l'intera suite S-Series nel 2021 (SX000H): le specifiche ora funzionano come un
+              sistema coerente e non come documenti separati. È la prima volta che sono abbastanza regolari da poterne
+              generare software direttamente.
+            </p>
+          </div>
+          <div class="card">
+            <p class="card__title">Chi deve conformarsi sono soprattutto PMI</p>
+            <p class="card__body">
+              Oltre l'<strong>80%</strong> della filiera aerospaziale italiana è composto da PMI altamente
+              specializzate. Un'implementazione su misura dello standard è fuori dalla loro portata: o esiste un
+              prodotto, o si continua con Excel.
+            </p>
+          </div>
+        </div>
+        <p class="note" style="margin-top: auto">
+          Fonti: ASD Europe, <em>Facts &amp; Figures 2024</em> · CTNA / Confindustria, mappatura del settore
+          aerospaziale italiano, 2024.
+        </p>
+      </div>
+      <span class="slide__num">06</span>
+    </section>
+
+    <!-- ════════ 07 · Mercato ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">Dimensione del mercato</p>
+        <h1>Costruita a partire da numeri con fonte — non affermata</h1>
+      </div>
+      <div class="slide__body">
+        <table class="table">
+          <thead>
+            <tr>
+              <th style="width: 100px">Livello</th>
+              <th style="width: 120px">Valore</th>
+              <th>Come è stata derivata</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>TAM</strong></td>
+              <td class="num num--good">≈ €4,9 mld</td>
+              <td>
+                Fatturato dell'industria aerospaziale e della difesa europea: <strong>€325,7 mld</strong> nel 2024 (ASD
+                Europe). Con ≈1,5% speso in software di compliance e dati tecnici di prodotto — filiera regolata, non
+                spesa IT generica — sono ≈€4,9 mld in Europa.
+              </td>
+            </tr>
+            <tr>
+              <td><strong>SAM</strong></td>
+              <td class="num num--good">≈ €320M</td>
+              <td>
+                Lo stesso 1,5% applicato alla filiera italiana: <strong>€21,4 mld</strong> di fatturato aerospaziale nel
+                2024, oltre 300 imprese e 56.000 addetti (CTNA / Confindustria).
+              </td>
+            </tr>
+            <tr>
+              <td><strong>SOM</strong></td>
+              <td class="num num--good">≈ €2,7M ARR</td>
+              <td>
+                Costruito dal basso sul beachhead: il Distretto Aerospaziale Piemonte conta <strong>450+ PMI</strong>,
+                €8+ mld di fatturato e 35.000+ addetti. Ipotizzando che ≈20% abbia obblighi ILS contrattuali (≈90
+                imprese) e un abbonamento medio di ≈€30k/anno per standard.
+              </td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="note" style="margin-top: auto">
+          TAM e SAM sono derivati dall'alto, il SOM dal basso, apposta: sono due metodi indipendenti. Le assunzioni
+          dell'1,5% (quota di spesa software), del 20% (imprese con obblighi ILS) e dei €30k (prezzo medio) sono
+          <strong>nostre e dichiarate come tali</strong> — non hanno fonte. Mercato adiacente già coperto dallo stesso
+          prodotto: la filiera navale italiana, €7,1 mld di valore aggiunto (OCSE, 2024).
+        </p>
+      </div>
+      <span class="slide__num">07</span>
+    </section>
+
+    <!-- ════════ 08 · Modello di business ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">Modello di business</p>
+        <h1>SaaS B2B a canone per standard, con tre percorsi di vendita nella stessa filiera</h1>
+      </div>
+      <div class="slide__body">
+        <div class="grid cols-3 fill" style="gap: 20px">
+          <div class="card">
+            <p class="card__tag">DIRETTO</p>
+            <p class="card__title">Vendita alla PMI fornitrice</p>
+            <p class="card__body">
+              Abbonamento annuale per standard implementato, a scaglioni sul volume di dati. Chi compra e chi usa sono
+              la stessa persona: il responsabile ingegneria o qualità che oggi gestisce questo problema a mano.
+            </p>
+          </div>
+          <div class="card">
+            <p class="card__tag">SPONSORIZZATO</p>
+            <p class="card__title">Vendita tramite il prime</p>
+            <p class="card__body">
+              Il prime sponsorizza o impone la piattaforma sul proprio pannello fornitori per standardizzare i dati ILS
+              in ingresso. Chi compra è la sua supply-chain o ingegneria; gli utenti sono i suoi fornitori.
+            </p>
+          </div>
+          <div class="card">
+            <p class="card__tag">LICENZA DEL MOTORE</p>
+            <p class="card__title">Vendita al vendor software</p>
+            <p class="card__body">
+              Chi già costruisce strumenti PLM/MRO per l'aerospazio implementa lo standard a mano. Può licenziare il
+              motore in white-label e smettere di pagare tempo-ingegnere per la copertura della specifica.
+            </p>
+          </div>
+        </div>
+        <p class="note" style="margin-top: auto">
+          Il canale diretto finanzia i primi clienti paganti; il canale sponsorizzato — raggiungibile tramite la rete di
+          I3P e del distretto — è ciò che trasforma un fornitore in un intero pannello.
+        </p>
+      </div>
+      <span class="slide__num">08</span>
+    </section>
+
+    <!-- ════════ 09 · Concorrenza ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">Concorrenza</p>
+        <h1>Nessuno di loro si riconfigura o si estende come questo</h1>
+      </div>
+      <div class="slide__body">
+        <table class="table">
+          <thead>
+            <tr>
+              <th style="width: 230px">Chi</th>
+              <th style="width: 310px">Cosa offre</th>
+              <th>Dove non basta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Excel e SharePoint</td>
+              <td>Ciò che la maggior parte delle PMI fornitrici usa davvero oggi</td>
+              <td>Nessuna struttura, nessuno standard, nessuna scala</td>
+            </tr>
+            <tr>
+              <td>I giganti PLM — Siemens, PTC, Dassault</td>
+              <td>Un po' di supporto S-Series dentro una piattaforma molto più grande</td>
+              <td>
+                Parziale e lento da estendere. Non sostituiamo il PLM: lavoriamo accanto a esso e copriamo
+                specificamente la parte S-Series.
+              </td>
+            </tr>
+            <tr>
+              <td>Strumenti ILS specialistici</td>
+              <td>Copertura approfondita dello standard per cui sono stati costruiti</td>
+              <td>Di solito un solo standard, e spesso software desktop datato</td>
+            </tr>
+            <tr>
+              <td>Strumenti costruiti internamente</td>
+              <td>Comuni nei grandi prime che hanno il budget per farsene uno</td>
+              <td>Costosi da ricostruire ogni volta che lo standard cambia</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="note" style="margin-top: auto">
+          La difendibilità non è un algoritmo: è il fatto che la copertura dello standard qui è un dato importato e non
+          codice scritto a mano. Una nuova issue, o uno standard in più, è un'importazione — non un progetto.
+        </p>
+      </div>
+      <span class="slide__num">09</span>
+    </section>
+
+    <!-- ════════ 10 · Go-to-market ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">Go-to-market</p>
+        <h1>Partire dal distretto torinese, poi seguire lo standard fuori dal Piemonte</h1>
+      </div>
+      <div class="slide__body">
+        <div class="flow fill">
+          <div class="flow__step">
+            <p class="flow__n">FASE 1</p>
+            <p class="flow__t">Beachhead</p>
+            <p class="flow__d">
+              Presentazioni calde alle PMI del Distretto Aerospaziale Piemonte tramite la rete di I3P e del
+              Politecnico.
+            </p>
+          </div>
+          <span class="flow__arrow">→</span>
+          <div class="flow__step">
+            <p class="flow__n">FASE 2</p>
+            <p class="flow__t">Primo pilota</p>
+            <p class="flow__d">
+              Un fornitore, uno standard, perimetro e prezzo fissi — la prova che la vendita diretta converte.
+            </p>
+          </div>
+          <span class="flow__arrow">→</span>
+          <div class="flow__step">
+            <p class="flow__n">FASE 3</p>
+            <p class="flow__t">Il pannello fornitori</p>
+            <p class="flow__d">
+              Quel riferimento apre la conversazione con la supply-chain di un prime del distretto, per un roll-out
+              sull'intero pannello.
+            </p>
+          </div>
+          <span class="flow__arrow">→</span>
+          <div class="flow__step flow__step--accent">
+            <p class="flow__n">FASE 4</p>
+            <p class="flow__t">Oltre l'Italia</p>
+            <p class="flow__d">
+              Gli stessi standard governano le filiere aerospaziali, navali e della difesa in tutta Europa — il prodotto
+              le parla già.
+            </p>
+          </div>
+        </div>
+      </div>
+      <span class="slide__num">10</span>
+    </section>
+
+    <!-- ════════ 11 · Stato onesto ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">A che punto siamo — senza abbellimenti</p>
+        <h1>Il prodotto è collaudato. Quello che manca è la prima conversazione commerciale.</h1>
+      </div>
+      <div class="slide__body">
+        <ul class="list list--check">
+          <li>
+            <strong>La piattaforma non è un mockup.</strong> Funziona oggi su sei specifiche ASD/AIA reali, generando
+            2.463 tipi di dato senza codice per singolo tipo. Le schermate della slide 5 sono il prodotto live, non un
+            rendering.
+          </li>
+          <li>
+            <strong>Nessun cliente firmato, nessun pilota in corso.</strong> Pre-revenue. Non ci sono conversazioni
+            commerciali aperte, né in questa nicchia né in quelle adiacenti: il lavoro fatto finora è stato tutto
+            prodotto.
+          </li>
+          <li>
+            <strong>Fondatore singolo, oggi ditta individuale.</strong> La costituzione di una srl innovativa è il
+            passo successivo e uno dei motivi concreti di questa candidatura.
+          </li>
+          <li>
+            <strong>Quello che c'è già.</strong> Contatti personali nel settore ILS/logistica aerospaziale — un punto di
+            partenza reale, ma non una rete commerciale.
+          </li>
+        </ul>
+        <p class="note" style="margin-top: auto">
+          Preferiamo dirlo qui, alla slide 11, che farvelo scoprire al primo colloquio.
+        </p>
+      </div>
+      <span class="slide__num">11</span>
+    </section>
+
+    <!-- ════════ 12 · Fondatore ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">Fondatore</p>
+        <h1>Un fondatore, full-stack sul prodotto e sul dominio</h1>
+      </div>
+      <div class="slide__body">
+        <div class="split split--wide-right2" style="align-items: start; flex: none">
+          <div class="shot" style="width: 220px; height: 300px; flex: none">
+            <img src="shots/founder.jpg" alt="Tagir Sharipov" style="object-position: top center" />
+          </div>
+          <div class="stack" style="gap: 14px">
+            <p class="card__tag">TAGIR SHARIPOV</p>
+            <p class="card__title" style="font-size: 22px">Fondatore e unico ingegnere</p>
+            <p class="card__body" style="font-size: 16px; line-height: 1.55">
+              Oltre 20 anni tra ingegneria del software enterprise, implementazione ERP e architettura enterprise —
+              delivery Oracle ERP per importanti gruppi petrolchimici e delle telecomunicazioni, lavoro sui sistemi
+              finanziari in VEON e Deloitte, poi Director of Financial Planning &amp; Reporting in Start Telecom. Più di
+              recente, di nuovo hands-on: ha contribuito a una soluzione enterprise ASD S-Series per Isselnord, a una
+              piattaforma di early-warning per rischi naturali per il Ministero dell'Ambiente e della Sicurezza
+              Energetica (MASE) e a un portale interno per la Cassa dei Dottori Commercialisti — prima di fondare XSDgo
+              per farlo a tempo pieno.
+            </p>
+            <ul class="list list--check list--tight" style="margin-top: 6px">
+              <li>Residente in Italia; disponibile a lavorare on-site a Torino.</li>
+              <li>Impegno a tempo pieno sul progetto.</li>
+              <li>
+                Il lato commerciale e go-to-market è esattamente dove serve l'incubazione — e dove cerchiamo un
+                co-fondatore commerciale.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <span class="slide__num">12</span>
+    </section>
+
+    <!-- ════════ 13 · Perché I3P e la richiesta ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">Perché I3P — e cosa chiediamo</p>
+        <h1>Non capitale. La rete del distretto, e una società con cui presentarsi.</h1>
+      </div>
+      <div class="slide__body">
+        <div class="split">
+          <div class="stack">
+            <p class="compare__head">Perché proprio I3P</p>
+            <ul class="list list--dot">
+              <li>
+                <strong>Il nostro mercato è a Torino.</strong> Il Distretto Aerospaziale Piemonte — 450+ PMI, 35.000+
+                addetti — è esattamente il bacino della slide 7.
+              </li>
+              <li>
+                <strong>La rete giusta.</strong> Politecnico, ESA BIC Turin e gli Aerospace &amp; Defence Meetings
+                mettono nella stessa stanza prime e fornitori: la platea che questo prodotto serve.
+              </li>
+              <li>
+                <strong>Nessuna diluizione, costi contenuti.</strong> Non stiamo raccogliendo un round: stiamo cercando
+                il primo cliente.
+              </li>
+            </ul>
+          </div>
+          <div class="stack">
+            <p class="compare__head">Cosa chiediamo</p>
+            <ul class="list list--num">
+              <li>
+                <strong>Presentazioni calde</strong> alle PMI e ai prime del distretto, al posto di una lista fredda.
+              </li>
+              <li>
+                <strong>Supporto alla costituzione</strong> della srl innovativa e all'impostazione societaria.
+              </li>
+              <li>
+                <strong>Mentorship commerciale</strong> su pricing e GTM in un mercato in cui questo fondatore non ha
+                mai venduto prima — e sulla ricerca di un co-fondatore commerciale.
+              </li>
+              <li>
+                <strong>Accesso a bandi e, più avanti, agli investitori</strong>, una volta che il primo pilota sarà
+                firmato.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <span class="slide__num">13</span>
+    </section>
+
+    <!-- ════════ 14 · Appendice ════════ -->
+    <section class="slide">
+      <div class="slide__head">
+        <p class="eyebrow">Appendice — materiale di supporto per le domande</p>
+        <h1>Ulteriori dettagli sulla piattaforma</h1>
+      </div>
+      <div class="slide__body">
+        <div class="split split--wide-right fill" style="gap: 24px">
+          <div class="stack">
+            <div class="shot shot--contain">
+              <img src="shots/explorer.png" alt="Explorer della scomposizione di prodotto" />
+            </div>
+            <p class="shot__caption">
+              Una vista personalizzata — l'albero di scomposizione del prodotto — registrata sopra il motore generico
+              senza modificarlo.
+            </p>
+          </div>
+          <ul class="list list--dot">
+            <li>
+              <strong>Standard già implementati.</strong> S2000M, S3000L, S4000P, S5000F, S6000T e SX002D — 2.463 tipi,
+              17.100 campi, tutti attivi e modificabili.
+            </li>
+            <li>
+              <strong>Testato su larga scala.</strong> 1.000.000 di parti, 6 milioni di record — elenco entità 2,6 ms,
+              dettaglio entità 5,5 ms, su PostgreSQL standard, senza ottimizzazioni.
+            </li>
+            <li>
+              <strong>Estensibile per punti definiti.</strong> Viste personalizzate, sezioni di navigazione, widget e
+              renderer di campo si registrano sopra il motore — il motore non conosce alcun cliente specifico.
+            </li>
+            <li>
+              <strong>Scambio dati standard.</strong> Import ed export SX005G, in streaming a memoria costante in
+              entrambe le direzioni: la dimensione del file non limita ciò che si può scambiare.
+            </li>
+            <li>
+              <strong>Tracciabilità.</strong> Registro di audit per entità — chi ha cambiato cosa e quando, richiesto in
+              ogni programma regolato.
+            </li>
+          </ul>
+        </div>
+      </div>
+      <span class="slide__num">14</span>
+    </section>
+
+    <!-- ════════ 15 · Contatti ════════ -->
+    <section class="slide slide--dark slide--center">
+      <p class="eyebrow">Prossimo passo</p>
+      <h1 class="display">Una demo dal vivo,<br />sui vostri dati o sui nostri.</h1>
+      <hr class="rule" style="margin: 40px 0" />
+      <dl class="kv" style="max-width: 620px">
+        <dt>Progetto</dt>
+        <dd>S-Series Suite XSDgo</dd>
+        <dt>Contatto</dt>
+        <dd>Tagir Sharipov</dd>
+        <dt>Email</dt>
+        <dd>semplice@giallo.it</dd>
+        <dt>Demo</dt>
+        <dd>Dimostrazione dal vivo su schemi ASD S-Series reali — 30 minuti</dd>
+      </dl>
+      <span class="slide__num">15</span>
+    </section>
+
+    <p class="screen-only">
+      Stampa in PDF: Cmd+P → Landscape → Margini: Nessuno → Grafica di sfondo ON. Per il restyling, modifica il blocco
+      di token in cima a <span class="mono">deck.css</span> — nessuna modifica HTML necessaria.
+    </p>
+  </body>
+</html>
